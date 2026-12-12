@@ -1,8 +1,8 @@
-\# Session 1 Reflection
+# Session 1 Reflection
 
 
 
-\## Q1. Why is a commit history useful when maintaining software?
+## Q1. Why is a commit history useful when maintaining software?
 
 
 
@@ -10,7 +10,7 @@ A commit history allows developers to track changes made to a project over time.
 
 
 
-\## Q2. Explain the difference between Git and GitHub.
+## Q2. Explain the difference between Git and GitHub.
 
 
 
@@ -18,7 +18,7 @@ Git is a version control tool used to manage and track changes on my local compu
 
 
 
-\## Q3. What risk does using a branch and pull request reduce?
+## Q3. What risk does using a branch and pull request reduce?
 
 
 
@@ -26,7 +26,7 @@ Using a separate branch allows me to make changes without directly affecting the
 
 
 
-\## Q4. Which commands changed only your computer and which changed GitHub?
+## Q4. Which commands changed only your computer and which changed GitHub?
 
 
 
@@ -34,37 +34,26 @@ Commands such as `git init`, `git add`, `git commit`, `git switch`, `git merge` 
 
 
 
-\## Git Concept Table
+## Git Concept Table
 
 
 
 | Term | Definition |
-
 |---|---|
-
 | Repository | A place that stores project files and their version history. |
-
 | Working tree | The folder containing files that I can view and edit. |
-
 | Staging area | An area where changes are prepared before committing. |
-
 | Commit | A saved snapshot of changes in a repository. |
-
 | Branch | A separate line of development used to work on changes independently. |
-
 | Merge | Combining changes from two branches. |
-
 | Remote | A linked repository hosted elsewhere, such as on GitHub. |
-
 | Push | Uploading local commits to a remote repository. |
-
 | Pull | Downloading and integrating changes from a remote repository. |
-
 | Clone | Creating a local copy of an existing repository. |
 
 
 
-\## Method Used
+## Method Used
 
 
 
